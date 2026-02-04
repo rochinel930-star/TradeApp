@@ -1,0 +1,7 @@
+{
+  "name": "MTF Trading Copilot",
+  "description": "A multi-timeframe trading analysis tool that uses Gemini Pro Vision to analyze M30, M15, and M5 charts to provide structured trading plans and risk assessments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
